@@ -1,5 +1,13 @@
 # @dvashim/typescript-config
 
+## 5.0.13
+
+### Patch Changes
+
+- [#155](https://github.com/dvashim/typescript-config/pull/155) [`fcfdc46`](https://github.com/dvashim/typescript-config/commit/fcfdc4674ec33f7c0993abd2e8b14722561f7f0f) - Update development dependencies
+  
+  - **Deps:** Bump `@biomejs/biome` to ^2.6.11 and `@changesets/cli` to ^3.2.0
+
 ## 5.0.12
 
 ### Patch Changes
