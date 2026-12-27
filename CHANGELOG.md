@@ -1,5 +1,17 @@
 # @dvashim/typescript-config
 
+## 5.0.14
+
+### Patch Changes
+
+- [#161](https://github.com/dvashim/typescript-config/pull/161) [`a14783f`](https://github.com/dvashim/typescript-config/commit/a14783fe5445f96c44fbbf633155e476f73bf6ab) - Update development dependencies and pnpm
+  
+  - **Deps:** Bump `@biomejs/biome` to ^2.6.12
+  - **Deps:** Bump `@dvashim/biome-config` to ^1.23.1
+  - **Deps:** Bump `typescript` to ^7.1.2
+  - **Deps:** Bump `vite` to ^8.4.6
+  - **Tooling:** Bump pnpm to 12.31.0
+
 ## 5.0.13
 
 ### Patch Changes
