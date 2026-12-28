@@ -31,16 +31,18 @@
     "check": "pnpm run \"/^check:.*/\"",
     "check:format": "biome format .",
     "check:publint": "publint --strict",
-    "check:ts": "for f in ./tests/*.json; do tsc -p \"$f\" || exit 1; done"
+    "check:ts": "for f in ./tests/*.json; do tsc -p \"$f\" || exit 1; done",
+    "fix": "biome check --write",
+    "format": "biome format --write"
   },
   "peerDependencies": {
     "typescript": ">=7.0.0"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.12",
+    "@biomejs/biome": "2.6.12",
     "@changesets/changelog-github": "^2.0.1",
     "@changesets/cli": "^3.2.0",
-    "@dvashim/biome-config": "^1.23.1",
+    "@dvashim/biome-config": "1.26.0",
     "@types/node": "^26.6.12",
     "publint": "^0.3.25",
     "typescript": "^7.1.2",
