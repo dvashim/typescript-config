@@ -83,6 +83,7 @@ Update development dependencies and pnpm
 
 - `check.yml` runs `pnpm run check` on PRs to `main` and pushes to `main`. Its `peer-typescript` matrix re-runs `check:ts` on `typescript@7` and `typescript@latest`. When a new major takes over `latest`, add an explicit entry for the one it replaced; if the peer range gets an upper bound, replace `latest` with every admitted major.
 - Pin every action to a full commit SHA with a `# vX.Y.Z` comment, and set `persist-credentials: false` on every `actions/checkout`.
-- `biome.json` turns off Biome's Markdown and YAML formatters because tools write `CHANGELOG.md`, `.changeset/`, `openspec/`, and `.agents/`, and their output would fail `check:format`. Before re-enabling either, exempt those paths (for YAML, also set `quoteStyle: "single"` and `bracketSpacing: false`).
+- `biome.json` turns off Biome's Markdown formatter because tools write `CHANGELOG.md`, `.changeset/`, `openspec/`, and `.agents/`, and their output would fail `check:format`. Before re-enabling it, exempt those paths.
+- Biome formats YAML, including the files OpenSpec generates; it skips `pnpm-lock.yaml` by itself. `biome.json` sets `quoteStyle: "single"` for YAML because `@dvashim/biome-config` deliberately leaves YAML at Biome's defaults, which use double quotes. Don't set `bracketSpacing` here, not even to its default `true`: written out, it adds spaces inside YAML lists (`[ '7', 'latest' ]`).
 - The OpenSpec CLI generates the skills in `.agents/skills/` (`.claude/skills/` symlinks to them). Don't hand-edit them; after a CLI upgrade, run `openspec update`.
 - Commits follow Conventional Commits, e.g. `feat(dist)!:`, `refactor(dist):`, `build(deps-dev):`, `ci:`, `docs:`, `chore(openspec):`.

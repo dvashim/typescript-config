@@ -186,7 +186,7 @@ importers:
   .:
     devDependencies:
       '@biomejs/biome':
-        specifier: ^2.6.12
+        specifier: 2.6.12
         version: 2.6.12
       '@changesets/changelog-github':
         specifier: ^2.0.1
@@ -195,8 +195,8 @@ importers:
         specifier: ^3.2.0
         version: 3.2.0
       '@dvashim/biome-config':
-        specifier: ^1.23.1
-        version: 1.23.1
+        specifier: 1.26.0
+        version: 1.26.0
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -358,9 +358,10 @@ packages:
     resolution: {integrity: sha512-tEj8X2No2A1c9NDnZECxiiJ8TP3vmFlN9tLlLeSaMqVW4tUmVG2R4qpv/eP4zymWxnymYLkLcIYVV0VcWj3RCQ==}
     engines: {node: '>= 20.12.0'}
 
-  '@dvashim/biome-config@1.23.1':
-    resolution: {integrity: sha512-n/PcF4Z34BnM02+RPzOim1MI6OeDBRYXVomjzEipJekfYzDGFPWr/Ru6p0yXZXgE8n33EMMqZTvX0mB7Jb5NKQ==}
+  '@dvashim/biome-config@1.26.0':
+    resolution: {integrity: sha512-fGFa6jMSmHZYvFcLuLaUSYYic1u1qjuEKk6S0q0cegc3/nc/zoj12DXd0r4Xp0CnDWltrKVujLQHjmo59st79w==}
     engines: {node: '>=24'}
+    hasBin: true
 
   '@manypkg/find-root@3.1.0':
     resolution: {integrity: sha512-BcSqCyKhBVZ5YkSzOiheMCV41kqAFptW6xGqYSTjkVTl9XQpr+pqHhwgGCOHQtjDCv7Is6EFyA14Sm5GVbVABA==}
@@ -1038,7 +1039,7 @@ snapshots:
       fast-wrap-ansi: 0.2.4
       sisteransi: 2.0.1
 
-  '@dvashim/biome-config@1.23.1': {}
+  '@dvashim/biome-config@1.26.0': {}
 
   '@manypkg/find-root@3.1.0':
     dependencies:
