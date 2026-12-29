@@ -1,5 +1,14 @@
 # @dvashim/typescript-config
 
+## 5.0.15
+
+### Patch Changes
+
+- [#163](https://github.com/dvashim/typescript-config/pull/163) [`7946eb1`](https://github.com/dvashim/typescript-config/commit/7946eb1d178a891be0146619274e062b50c1c847) - Update Biome config and format YAML with Biome
+  
+  - **Deps:** Bump `@dvashim/biome-config` to 1.26.0, and pin it and `@biomejs/biome` to exact versions
+  - **Tooling:** Turn Biome's YAML formatter back on, with single quotes
+
 ## 5.0.14
 
 ### Patch Changes
